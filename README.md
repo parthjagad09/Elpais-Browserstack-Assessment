@@ -1,10 +1,12 @@
-El País Opinion Scraper – Selenium + BrowserStack (Node.js)
-Project Overview
+# El País Opinion Scraper – Selenium + BrowserStack (Node.js)
+
+# Project Overview
 
 This project demonstrates web scraping, API integration, text processing, and cross-browser testing using Selenium WebDriver with Node.js.
 The automation script extracts articles from the Opinion section of El País (Spanish news website), translates article titles into English, performs word frequency analysis, and executes tests locally as well as on BrowserStack.
 
-🚀 Features Implemented
+# 🚀 Features Implemented
+
 1️⃣ Web Scraping (Spanish Content)
 
 Navigates to: https://elpais.com/opinion/
@@ -21,7 +23,7 @@ Article content preview
 
 Downloads and saves cover images (if available)
 
-2️⃣ Translation API Integration
+# 2️⃣ Translation API Integration
 
 Uses RapidAPI Translation
 
@@ -31,7 +33,7 @@ Handles API rate limits gracefully
 
 Prints translated titles in console
 
-3️⃣ Text Processing
+# 3️⃣ Text Processing
 
 Analyzes translated titles
 
@@ -39,7 +41,7 @@ Identifies words repeated more than twice
 
 Displays repeated words with occurrence count
 
-4️⃣ Cross-Browser Execution
+# 4️⃣ Cross-Browser Execution
 
 Runs locally using Selenium (Chrome)
 
@@ -55,7 +57,7 @@ macOS / Mobile devices
 
 iPhone / Android devices
 
-🛠 Tech Stack
+# 🛠 Tech Stack
 
 Node.js
 
@@ -69,36 +71,50 @@ BrowserStack Automate
 
 dotenv (Environment variables)
 
-📂 Project Structure
+# 📂 Project Structure
 elpais-browserstack-assessment
+
 │── src/
-│   ├── scraper.js
+
+│   ├── scraper.
+
 │   ├── translator.js
+
 │   ├── analyzer.js
+
 │── images/
+
 │── index.js
+
 |── browserstack
+
 │── ├── parallelTest.js
+
 │── .env
+
 │── package.json
+
 │── README.md
 
 
-⚙️ Setup Instructions
+# ⚙️ Setup Instructions
 
-1️⃣ Clone Repository
+# 1️⃣ Clone Repository
 git clone https://github.com/<your-username>/elpais-browserstack-assessment.git
 cd elpais-browserstack-assessment
-2️⃣ Install Dependencies
+
+# 2️⃣ Install Dependencies
 npm install
-3️⃣ Set Environment Variables
+
+# 3️⃣ Set Environment Variables
 
 Create a .env file in the root directory:
 
 RAPID_API_KEY=your_rapidapi_key
 BROWSERSTACK_USERNAME=your_username
 BROWSERSTACK_ACCESS_KEY=your_access_key
-▶️ Run Project
+
+# ▶️ Run Project
 Run Locally
 npm start
 
@@ -117,7 +133,7 @@ npm start browserstack
 
 This will execute tests on BrowserStack cloud across multiple browsers/devices.
 
-📊 Expected Output
+# 📊 Expected Output
 
 Spanish article titles printed
 
@@ -133,7 +149,7 @@ Repeated word frequency analysis
 
 Successful BrowserStack execution logs
 
-✅ Assignment Coverage
+# ✅ Assignment Coverage
 
 ✔ Web scraping using Selenium
 ✔ Spanish content validation
@@ -142,7 +158,7 @@ Successful BrowserStack execution logs
 ✔ Text processing & frequency analysis
 ✔ Parallel execution on BrowserStack
 
-📌 Notes
+# 📌 Notes
 
 Includes handling for RapidAPI rate limits (HTTP 429).
 
@@ -150,7 +166,7 @@ Modular structure for easy debugging and extension.
 
 Compatible with both local and cloud execution.
 
-👤 Author
+# 👤 Author
 
 Parth Jagad
 B.Tech Computer Engineering Student
